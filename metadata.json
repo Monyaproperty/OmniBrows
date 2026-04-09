@@ -1,0 +1,5 @@
+{
+  "name": "OmniAgent Browser Automation",
+  "description": "AI Agent browser automation with Puppeteer concepts, Gemini models, Autopost, MCP, and SQLite memory.",
+  "requestFramePermissions": []
+}
